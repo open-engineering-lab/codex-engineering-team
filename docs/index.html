@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Codex Engineering Team | Open Engineering Lab</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#092539;--mint:#64e2ca;--gold:#ffc460;--line:#33566a;--paper:#f4f7f5}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 system-ui,sans-serif}
+header,main,footer{width:min(1220px,92%);margin:auto}
+header,footer,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header,footer{padding:24px 0;border-bottom:1px solid #c7d6d8}
+.brand{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:720}
+a{color:inherit;text-underline-offset:4px;font-weight:600}
+nav,footer{font-size:15px}
+button,.cta{font:600 15px system-ui;cursor:pointer;color:inherit;background:none;border:0;border-radius:7px;padding:10px 14px;text-decoration:none}
+button:hover,.cta:hover{box-shadow:inset 0 0 0 1px currentColor}
+[aria-pressed=true],.cta{background:var(--ink);color:white}
+.cta{padding:15px 19px;display:inline-block;margin:7px 7px 7px 0}
+.hero{display:grid;grid-template-columns:0.85fr 1.15fr;align-items:center;gap:5%;padding:64px 0}
+h1{font-size:clamp(48px,5.6vw,78px);line-height:1;letter-spacing:-.055em;margin:24px 0}
+h2{line-height:1.2;letter-spacing:-.03em;font-size:30px}
+p{color:#435c68}
+small,code{font:600 14px/1.5 Consolas,monospace}
+small{letter-spacing:.07em;color:#04685e}
+.lab{background:var(--ink);border-radius:18px;padding:clamp(15px,2vw,30px);color:white;box-shadow:0 18px 36px #102f401c}
+.lab [aria-pressed=true]{background:var(--mint);color:var(--ink)}
+.lab p{font-size:15px;color:#d1e2ed;margin-bottom:0}
+.lab .row{gap:6px}
+#diagram{display:block;width:100%;margin:18px 0;border-block:1px solid var(--line);background:radial-gradient(#375969 1px,transparent 1px) center/20px 20px}
+text{fill:white;font:600 22px system-ui;text-anchor:middle}
+output{color:var(--gold);font-weight:650}
+input{width:100%;margin:14px 0 18px;accent-color:var(--mint);cursor:pointer}
+#values{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:18px;font-variant-numeric:tabular-nums;color:var(--mint)}
+.steps{border-top:1px solid #c7d6d8;padding:30px 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+code{display:inline-block;background:#e2ecea;padding:8px;border-radius:5px;overflow-wrap:anywhere}
+footer{border-top:1px solid #c7d6d8;border-bottom:0}
+html[lang=ru] [lang=en],html[lang=en] [lang=ru]{display:none}
+@media(max-width:940px){.hero,.grid{grid-template-columns:1fr;gap:24px}.hero{padding:32px 0}h1{font-size:clamp(39px,9vw,62px)}.grid p{margin:8px 0}header{padding:14px 0}nav{gap:8px}}
+@media(max-width:550px){button{font-size:14px;padding:9px}text{font-size:26px}#values{font-size:16px}.lab{padding:12px}.brand{font-size:15px}}
+</style>
+</head>
+<body>
+<header>
+<div class="brand"><svg width="41" height="41" viewBox="0 0 128 128" aria-hidden="true"><rect width="128" height="128" rx="26" fill="#092539"/><g fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M15 78H113M27 78V98M101 78V98" stroke="white" stroke-width="7"/><path d="M15 77L40 36L64 77L88 36L113 77M40 36H88" stroke="#53d9c6" stroke-width="6"/><path d="M47 97H81" stroke="#ffc460" stroke-width="6"/></g></svg>Open Engineering Lab</div>
+<nav><a href="https://github.com/open-engineering-lab/codex-engineering-team">GitHub ↗</a><div><button id="ru" aria-pressed="true">RU</button><button id="en" aria-pressed="false">EN</button></div></nav>
+</header>
+<main>
+<div class="hero">
+<section>
+<small>CODEX / v0.4.0 &nbsp; · &nbsp; MIT</small>
+<h1>Codex<br>Engineering<br>Team</h1>
+<p lang="ru">15 профилей специалистов для Codex и учебные задачи с проверкой на Python. Меняйте положение силы на балке или ширину грузовой полосы и сверяйте результат по формулам.</p>
+<p lang="en">Explore 15 Russian-language specialist profiles for Codex and worked examples with Python checks. Move a load or adjust a tributary width and follow the equations.</p>
+<a class="cta" href="https://github.com/open-engineering-lab/codex-engineering-team/releases/tag/v0.4.0"><span lang="ru">Скачать EXE и ZIP</span><span lang="en">Get EXE and ZIP</span> ↓</a>
+<a href="https://github.com/open-engineering-lab/codex-engineering-team/blob/v0.4.0/docs/team-trial.md"><span lang="ru">Пробная задача</span><span lang="en">Team trial</span> ↗</a>
+</section>
+<section class="lab">
+<div class="row">
+<div><button id="beam" aria-pressed="true"><span lang="ru">Балка</span><span lang="en">Beam</span></button>
+<button id="strip" aria-pressed="false"><span lang="ru">Грузовая полоса</span><span lang="en">Load strip</span></button></div>
+<button id="reset"><span lang="ru">Сбросить</span><span lang="en">Reset</span> ↺</button>
+</div>
+<p id="model"></p>
+<svg id="diagram" viewBox="0 0 600 320" role="img">
+<g id="spanView">
+<path d="M54 100H546" stroke="white" stroke-width="8"/>
+<path d="M54 105l-14 23h28zM546 105l-14 23h28zM530 134h32" stroke="#64e2ca" stroke-width="3" fill="#64e2ca"/>
+<text x="54" y="162">A</text><text x="546" y="162">B</text>
+<g id="point"><path d="M0 46V92m-10-14L0 92L10 78" stroke="#ffc460" stroke-width="5" fill="none"/><text id="force" y="34"></text></g>
+<path d="M54 188H546" stroke="white" stroke-width="2"/>
+<path id="curve" stroke="#64e2ca" stroke-width="3" fill="#64e2ca" fill-opacity=".2"/>
+<text x="54" y="226">M</text><text id="peak"></text>
+</g>
+<g id="areaView" display="none">
+<defs><pattern id="lines" width="12" height="12" patternTransform="rotate(35)" patternUnits="userSpaceOnUse"><path d="M0 0V12" stroke="#64e2ca" stroke-width="4"/></pattern></defs>
+<rect id="area" x="54" width="492" stroke="#64e2ca" stroke-width="3" fill="url(#lines)"/>
+<path d="M54 155H546" stroke="#ffc460" stroke-width="8"/>
+<text id="pressure" x="300" y="31"></text>
+<path d="M54 274H546M54 265v18M546 265v18" stroke="white" stroke-width="2"/>
+<text x="300" y="307" id="length"></text>
+</g>
+</svg>
+<div class="row"><label id="caption" for="slider"></label><output id="reading" for="slider"></output></div>
+<input type="range" id="slider" min=".5" max="7.5" step=".5" value="3">
+<div id="values" aria-live="polite"></div>
+<p id="formula"></p>
+</section>
+</div>
+<section class="steps">
+<h2><span lang="ru">Как проверить расчёт</span><span lang="en">Check the calculation</span></h2>
+<div class="grid">
+<div><small>01 / PYTHON 3.11+</small>
+<p lang="ru">Распакуйте ZIP. Из корня проекта запустите проверку исходных примеров.</p>
+<p lang="en">Extract the ZIP. Run the reference checks from the project root.</p>
+<code>python examples/demo.py</code></div>
+<div><small>02 / <span lang="ru">СВЕРКА</span><span lang="en">REFERENCE</span></small>
+<p lang="ru">Нажмите «Сбросить». Для балки в задаче 2 реакции равны 15 и 9 кН. Для полосы в задаче 1 равнодействующая равна 120 кН.</p>
+<p lang="en">Select Reset. In example 2 the reactions are 15 and 9 kN. In example 1 the total strip load is 120 kN.</p>
+<a href="https://github.com/open-engineering-lab/codex-engineering-team/blob/v0.4.0/examples/README.md"><span lang="ru">Условия и решения</span><span lang="en">Worked examples</span> ↗</a></div>
+<div><small>03 / CODEX</small>
+<p lang="ru">Передайте двум специалистам одинаковые исходные данные по отдельности. Сравните уравнения равновесия и единицы измерения.</p>
+<p lang="en">Give two specialists the same inputs separately. Compare their equilibrium equations and units.</p>
+<a href="https://github.com/open-engineering-lab/codex-engineering-team/issues/1"><span lang="ru">Обсуждение</span><span lang="en">Discussion</span> ↗</a></div>
+</div>
+</section>
+</main>
+<footer><span lang="ru">Учебные примеры. Собственный вес и осадки опор не учтены. Проверка по нормам не выполняется.</span><span lang="en">Teaching examples only. No self-weight, support settlement or design code checks.</span>
+<a href="https://github.com/open-engineering-lab/codex-engineering-team/blob/v0.4.0/LICENSE">MIT</a></footer>
+<script>
+const el=id=>document.getElementById(id), slider=el('slider');
+let english=false, beam=true;
+const tr=(ru,en)=>english?en:ru;
+function draw(){
+ const v=Number(slider.value),m=tr('м','m'),k=tr('кН','kN');
+ const n=x=>x.toLocaleString(english?'en':'ru');
+ el('reading').textContent=n(v)+' '+m;
+ slider.setAttribute('aria-valuetext',el('reading').textContent);
+ el('caption').textContent=beam?tr('От опоры A до силы','Distance from A to load'):tr('Ширина полосы','Strip width');
+ el('model').textContent=beam?tr('Шарнирно опёртая балка, пролёт 8 м. Ниже показана эпюра изгибающих моментов.','Simply supported beam, 8 m span. Bending moment diagram below.'):tr('Вид сверху. Одна балка воспринимает всю нагрузку с выделенной полосы.','Plan view. One beam carries the entire load from the shaded strip.');
+ el('diagram').setAttribute('aria-label',el('model').textContent);
+ let values;
+ if(beam){
+  const x=54+61.5*v,B=24*v/8,A=24-B,M=A*v;
+  el('force').textContent='24 '+k;
+  el('point').setAttribute('transform','translate('+x+' 0)');
+  el('curve').setAttribute('d','M54 188 L'+x+' '+(188+2*M)+' L546 188 Z');
+  el('peak').setAttribute('x',Math.min(492,Math.max(108,x)));
+  el('peak').setAttribute('y',222+2*M);
+  el('peak').textContent=n(M)+' '+k+'·'+m;
+  values=['A = '+n(A)+' '+k,'B = '+n(B)+' '+k,'Mₘₐₓ = '+n(M)+' '+k+'·'+m];
+  el('formula').textContent='B = 24 × '+n(v)+' / 8 = '+n(B)+' '+k+'. A = 24 − '+n(B)+' = '+n(A)+' '+k+'. Mₘₐₓ = '+n(A)+' × '+n(v)+' = '+n(B)+' × '+n(8-v)+' = '+n(M)+' '+k+'·'+m+'.';
+ }else{
+  el('area').setAttribute('height',41*v);
+  el('area').setAttribute('y',155-20.5*v);
+  el('pressure').textContent='p = 4 '+k+'/'+m+'²';
+  el('length').textContent='12 '+m;
+  values=['q = '+n(4*v)+' '+k+'/'+m,'F = '+n(48*v)+' '+k];
+  el('formula').textContent='q = 4 × '+n(v)+' = '+n(4*v)+' '+k+'/'+m+'. F = '+n(4*v)+' × 12 = 4 × '+n(12*v)+' = '+n(48*v)+' '+k+'.';
+ }
+ el('values').replaceChildren(...values.map(t=>{const s=document.createElement('b');s.textContent=t;return s}));
+}
+function reset(){
+ slider.max=beam?7.5:5;
+ slider.value=beam?3:2.5;
+ draw();
+}
+function select(isBeam){
+ if(beam===isBeam)return;
+ beam=isBeam;
+ el('spanView').setAttribute('display',beam?'inline':'none');
+ el('areaView').setAttribute('display',beam?'none':'inline');
+ el('beam').setAttribute('aria-pressed',beam);
+ el('strip').setAttribute('aria-pressed',!beam);
+ reset();
+}
+function language(en){
+ english=en;
+ document.documentElement.lang=tr('ru','en');
+ el('en').setAttribute('aria-pressed',en);
+ el('ru').setAttribute('aria-pressed',!en);
+ draw();
+}
+el('beam').onclick=()=>select(true);
+el('strip').onclick=()=>select(false);
+el('ru').onclick=()=>language(false);
+el('en').onclick=()=>language(true);
+slider.oninput=draw;
+el('reset').onclick=reset;
+language(!navigator.language.toLowerCase().startsWith('ru'));
+</script>
+</body>
+</html>
