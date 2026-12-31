@@ -3,15 +3,15 @@
 <p align="center">Инженерные расчёты, проверка ведомостей и работа с ревизиями в Codex</p>
 <p align="center"><a href="docs/English.md">English guide</a> · <a href="examples/README.md">Учебные задачи</a> · <a href="docs/benchmark.md">Эксперимент</a> · <a href="LICENSE">MIT</a></p>
 
-[![Tests](https://github.com/egoravalyaev-ai/codex-engineering-team/actions/workflows/tests.yml/badge.svg)](https://github.com/egoravalyaev-ai/codex-engineering-team/actions/workflows/tests.yml)
-[![Release](https://img.shields.io/github/v/release/egoravalyaev-ai/codex-engineering-team)](https://github.com/egoravalyaev-ai/codex-engineering-team/releases)
+[![Tests](https://github.com/open-engineering-lab/codex-engineering-team/actions/workflows/tests.yml/badge.svg)](https://github.com/open-engineering-lab/codex-engineering-team/actions/workflows/tests.yml)
+[![Release](https://img.shields.io/github/v/release/open-engineering-lab/codex-engineering-team)](https://github.com/open-engineering-lab/codex-engineering-team/releases)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-176880)
 
 **Версия 0.2.0** объединяет 15 профилей специалистов, 10 инженерных методик и четыре набора инструментов Python. Можно начать с расчёта балки, проверить формулу в таблице или сравнить две редакции ведомости. Для учебных примеров достаточно Python 3.11.
 
 ## Быстрый старт
 
-1. [Скачайте ZIP](https://github.com/egoravalyaev-ai/codex-engineering-team/archive/refs/tags/v0.2.0.zip) и распакуйте вместе со скрытыми каталогами.
+1. [Скачайте ZIP](https://github.com/open-engineering-lab/codex-engineering-team/archive/refs/tags/v0.2.0.zip) и распакуйте вместе со скрытыми каталогами.
 2. Откройте терминал в папке с `check.py`. В Windows вместо `python` можно использовать `py -3.11`.
 3. Проверьте комплект и запустите три задачи с контрольными ответами.
 
@@ -65,6 +65,6 @@ python install.py uninstall ../engineering-demo
 
 Дополнительные [библиотеки](requirements-optional.txt) нужны для отдельных форматов. Устанавливайте их в виртуальной среде. Инструменты для домашнего профиля и сбора метрик запускайте отдельно в тестовом окружении. Сетевой поиск предназначен для открытых запросов. Рабочие чертежи, ключи и журналы не прикладывайте к сообщениям об ошибках.
 
-Тесты проверяют программные операции и учебные ответы. Проектные решения и применимость нормативов проверяет инженер. При [сообщении об ошибке](https://github.com/egoravalyaev-ai/codex-engineering-team/issues) укажите версию, команду, обезличенный пример и ожидаемый результат.
+Тесты проверяют программные операции и учебные ответы. Проектные решения и применимость нормативов проверяет инженер. При [сообщении об ошибке](https://github.com/open-engineering-lab/codex-engineering-team/issues) укажите версию, команду, обезличенный пример и ожидаемый результат.
 
-Независимый проект сообщества · [История выпусков](https://github.com/egoravalyaev-ai/codex-engineering-team/releases)
+Независимый проект сообщества · [История выпусков](https://github.com/open-engineering-lab/codex-engineering-team/releases)
