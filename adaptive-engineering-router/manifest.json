@@ -1,0 +1,16 @@
+{
+  "name": "Adaptive Engineering Router",
+  "version": "1.3.1",
+  "sha256": {
+    "app_server.py": "5b099e7831056a51fa1d063dc92fc1d17a2e2d44f4d4a3ff5e7d990266f5b29f",
+    "install.py": "1e07b339e6256add918dc93674ffa453be0c8f402eda9304be6deee3ee2b300d",
+    "mcp_entry.py": "07c106138ab731ec8b05cca2188a6b393120289f65fab2871eaf77debef66a57",
+    "RECOVERY.md": "ab72007114cc71f980d2f3f2115078e3ad50073f61d0193a74207b6f66772a9d",
+    "route-guide.md": "824f628f7ab0236bfeddbae42941d7053b2061e95400cc9af83e78685a697122",
+    "router.py": "bb21c924fce6ad6c5cfe23b28016dc74ac94bd2444f3c225d75f5b568b1691cc",
+    "telemetry.py": "3ed2b1bb14595db70119f52822461286bcdb7a7a52a66bb8d0cdbc988cf280b4",
+    "test_lifecycle.py": "b2fcf827232854d33a7b8bd9af949855a84e4fe7471bff6f0a9c1a035b75761c",
+    "test_resolution.py": "47f5211c3047ffc066c41ab3c5df2b2a29edbf5cb07a831d3cd629d254ea44e3",
+    "VERSION": "10e2e117b01523891ca271a615ae36e9d5e52348fd7d642f66727602c1b8dcbe"
+  }
+}

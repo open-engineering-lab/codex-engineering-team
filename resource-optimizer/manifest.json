@@ -1,0 +1,18 @@
+{
+  "version": "1.1.0",
+  "files": {
+    "context-guide.md": "f9d9b5c5c84bb92f8c41fafe1036fcda04c2e86da68de4daaa4d3c341af9abeb",
+    "ledger.py": "ca84dba4cef0a9011f23e83988c1d033e424a3920b85969a851d2c86c1d4475b",
+    "local_ops.py": "7754133b4fc14aab556da7e15c6ee3bab606885450178caacd468a2dcd54bccd",
+    "metrics.py": "7768b235ca15558cc4f709d3917e32033ddd31208d1191e881c0f860d636308a",
+    "optimizer.py": "2212666abda5325d97c18e6479911f250dba391e30302aaa16056670de4b4c3a",
+    "practical.py": "6d0e62620f1e84976f66c2ea8391f96e61a4e8a2d556d7498017615135aed336",
+    "profiles.py": "4ec53a4de1815c518b15ac22a84be64b5c343f864c7c71587971c973db7a7e5c",
+    "README.md": "05da41c7f8047d3928f69327e2abfa46e8611e0eca42ee43fc61427996951828",
+    "test_final.py": "ee658b56fab1fe945b9901ecbb90c547802fcb0add82de0443d30b468427b939",
+    "test_local_ops.py": "66e8e636b8003fc76a3b4e39a1d903a5a61b7ae116ab92aabc8b15a9e5d0921d",
+    "test_metrics.py": "dd2c66bbc4da7fe7f9ca793895c72ecd5a26cf5560f4162f19ac9864754dbb9a",
+    "test_optimizer.py": "456273e5dabc5ebd746dcf4d48aedf8d1e2b30c0bc54ed32ee4d6119071f18ce",
+    "VERSION": "6ca2e3356014241331fb2b399428fca23c558e3f3d428edcf4f56eb0fe907069"
+  }
+}

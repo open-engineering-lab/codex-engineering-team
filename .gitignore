@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.sqlite*
+*.db
+*.log
+.env*
+.venv/
+.engineering/
+cache/
+auth.json
+config.toml
+*.bak
+codex-executable.txt
+install-state.json

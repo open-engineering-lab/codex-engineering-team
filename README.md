@@ -1,2 +1,53 @@
-# codex-engineering-team
-15 engineering roles, 10 domain skills and Python tools for Codex. Russian-language workflows for civil and bridge engineering.
+# Codex Engineering Team
+
+**v0.1.0-alpha.1 · MIT · Python 3.11+**
+
+Russian-language civil and bridge engineering workflows for Codex. Open this repository as a project and run `python -X utf8 check.py` for an offline check. The optional Python tools do not install themselves. Review all engineering results with a qualified engineer.
+
+## Первая проверка за пять минут
+
+Скачайте **Code → Download ZIP**, распакуйте архив и откройте папку с этим README как проект в Codex. Просмотрите [правила проекта](AGENTS.md) до предоставления доступа. Для базовой проверки достаточно Python 3.11 и стандартной библиотеки.
+
+```sh
+python -X utf8 check.py
+```
+
+Проверка сверяет профили с инструкциями, контрольные суммы двух модулей и синтаксис Python. Она создаёт временный пустой реестр. Предупреждение REVIEW об отсутствии документов в нём ожидаемо.
+
+Попробуйте учебную задачу в новом чате проекта.
+
+> Поручи structural_engineer и independent_auditor отдельно проверить сумму двух сил одного направления. В ведомости записано 12 кН + 800 Н = 812 кН. Покажи приведение единиц, ошибку и результаты каждой фактически выполненной проверки. Файлы не меняй.
+
+Ожидаемый результат – 12,8 кН. Проверьте, появились ли два отдельных запуска. При недоступности делегирования можно прочитать инструкции ролей вручную. Скрипт check.py не запускает агентов.
+
+## Состав
+
+| Модуль | Назначение |
+|---|---|
+| [Engineering Team](plugins/engineering-team/skills) | 15 ролей. [Проектные профили](.codex/agents) подготовлены из исходников 1.0.3. |
+| [Инженерные навыки](.agents/skills) | 10 методик по обследованию, расчётам, МКЭ, Excel и исследованиям. |
+| [Adaptive Engineering Router](adaptive-engineering-router/route-guide.md) | Выбор исполнителей, резервирование и учёт результата. Для интеграции нужны совместимый Codex CLI и отдельная настройка MCP. |
+| [Resource Optimizer](resource-optimizer) | Выборки из файлов и локальные метрики. |
+| [Engineering Workspace](engineering-workspace) | Реестр документов, ревизии и контрольные суммы. |
+| [Research Toolkit](engineering-research-toolkit) | Поиск публикаций, проверка DOI и карточки источников. |
+
+## Работа с инструментами
+
+Из корня проекта проверьте доступные команды. Используйте отдельную среду Python для дополнительных зависимостей из [списка](requirements-optional.txt).
+
+```sh
+python -X utf8 engineering-workspace/ew.py --help
+python -X utf8 resource-optimizer/optimizer.py --help
+python -X utf8 engineering-research-toolkit/toolkit.py --help
+python -X utf8 adaptive-engineering-router/router.py --help
+```
+
+Для нового учебного каталога создайте пустую папку demo, затем выполните `python -X utf8 engineering-workspace/ew.py init demo --name Demo`. Команда `python -X utf8 engineering-workspace/ew.py status demo` покажет состояние реестра.
+
+## Границы альфа-версии
+
+Модули объединены в одном репозитории. Автоматическая установка в домашний профиль отключена по умолчанию. Инструкции отдельных модулей относятся к их собственным версиям. Для первого знакомства не запускайте их установщики. Они могут менять глобальные настройки, читать локальные журналы и создавать базы. Для испытаний используйте отдельный профиль. Внешние приложения, MCP-серверы и ключи не входят в комплект. Для сетевого поиска используйте только открытые запросы без сведений о заказчиках. Не прикладывайте журналы, рабочие чертежи и ключи к обращениям на GitHub.
+
+Сквозная работа агентов с установленными приложениями и сетевыми сервисами требует проверки в вашей среде. Частота ошибок и экономия токенов не измерены. Ответственность за инженерные решения остаётся у специалиста. Для сообщения об ошибке укажите версию, команду, обезличенный пример и ожидаемый результат.
+
+Независимый проект сообщества. [Лицензия MIT](LICENSE).
