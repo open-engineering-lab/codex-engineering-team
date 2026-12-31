@@ -7,6 +7,16 @@
 [![Release](https://img.shields.io/github/v/release/open-engineering-lab/codex-engineering-team)](https://github.com/open-engineering-lab/codex-engineering-team/releases)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-176880)
 
+## Try a calculation in one minute
+
+Codex Engineering Team pairs Russian-language engineering roles with small Python programs that let you check a result independently. The examples run offline with Python 3.11, without a Codex account, CAD software or an API key.
+
+Run `python examples/demo.py` from the repository root. In [example 2](examples/README.md), a 24 kN point load acts 3 m from the left support of an 8 m simply supported beam. The script checks **15 kN** and **9 kN** at the supports. The peak moment is **45 kN·m** from either side of the load.
+
+To try the same case in Codex, ask `structural_engineer` to solve it and compare the result with the script. The automated tests cover the reference calculations and software behavior. Agent responses and real designs require separate review.
+
+[English setup guide](docs/English.md) · [Test runs](https://github.com/open-engineering-lab/codex-engineering-team/actions/workflows/tests.yml) · [Release history](https://github.com/open-engineering-lab/codex-engineering-team/releases) · [Contribute / Как помочь](CONTRIBUTING.md)
+
 **Версия 0.2.0** объединяет 15 профилей специалистов, 10 инженерных методик и четыре набора инструментов Python. Можно начать с расчёта балки, проверить формулу в таблице или сравнить две редакции ведомости. Для учебных примеров достаточно Python 3.11.
 
 ## Быстрый старт
