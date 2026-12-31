@@ -17,9 +17,19 @@ To try the same case in Codex, ask `structural_engineer` to solve it and compare
 
 [English setup guide](docs/English.md) · [Test runs](https://github.com/open-engineering-lab/codex-engineering-team/actions/workflows/tests.yml) · [Release history](https://github.com/open-engineering-lab/codex-engineering-team/releases) · [Contribute / Как помочь](CONTRIBUTING.md)
 
-## Версия 0.4.0
+## Версия 0.5.0
 
-[Демонстрационный сайт / Live demo](https://open-engineering-lab.github.io/codex-engineering-team/) · [Windows x64](https://github.com/open-engineering-lab/codex-engineering-team/releases/download/v0.4.0/CET-Setup-0.4.0.exe) · [Проверка контрольных задач](docs/team-trial.md)
+**Проверка Excel.** В ведомости подрядчика формулу могли заменить числом, а в смете изменить ссылку. [Пройдите два примера](examples/excel_review.md) и сравните свою книгу с предыдущей редакцией. Файлы остаются на компьютере. Формулы не пересчитываются.
+
+```sh
+python -m pip install "openpyxl>=3.1"
+python examples/excel_review.py demo cet-demo
+```
+
+[Найти ошибку в браузере](https://open-engineering-lab.github.io/codex-engineering-team/#excel) · [Excel walkthrough in English](examples/excel_review.md#english)
+
+
+[Демонстрационный сайт / Live demo](https://open-engineering-lab.github.io/codex-engineering-team/) · [Windows x64](https://github.com/open-engineering-lab/codex-engineering-team/releases/download/v0.5.0/CET-Setup-0.5.0.exe) · [Проверка контрольных задач](docs/team-trial.md)
 
 Для графической установки в Windows x64 скачайте EXE и [сверьте SHA-256](docs/windows.md). Файл без цифровой подписи. В установщик встроена среда запуска окна. Для дальнейшей работы со скриптами нужен Python 3.11+. Используйте новую папку и сохраните установщик для удаления.
 
@@ -32,11 +42,11 @@ To try the same case in Codex, ask `structural_engineer` to solve it and compare
 - [Консоль и подвеска](examples/structures.md) проверяются командой `python examples/structures.py`. Для интерактивной демонстрации откройте [beam.html](examples/beam.html) из распакованной папки в браузере.
 - [Оставьте отзыв о первом запуске](https://github.com/open-engineering-lab/codex-engineering-team/issues/new?template=field_test.md). Используйте только учебные данные.
 
-**Версия 0.4.0** объединяет 15 профилей специалистов, 10 инженерных методик и четыре набора инструментов Python. Можно начать с расчёта балки, проверить формулу в таблице или сравнить две редакции ведомости. Для учебных примеров достаточно Python 3.11.
+**Версия 0.5.0** объединяет 15 профилей специалистов, 10 инженерных методик и четыре набора инструментов Python. Можно начать с расчёта балки, проверить формулу в таблице или сравнить две редакции ведомости. Для учебных примеров достаточно Python 3.11.
 
 ## Быстрый старт
 
-1. [Скачайте ZIP](https://github.com/open-engineering-lab/codex-engineering-team/archive/refs/tags/v0.4.0.zip) и распакуйте вместе со скрытыми каталогами.
+1. [Скачайте ZIP](https://github.com/open-engineering-lab/codex-engineering-team/archive/refs/tags/v0.5.0.zip) и распакуйте вместе со скрытыми каталогами.
 2. Откройте терминал в папке с `check.py`. В Windows вместо `python` можно использовать `py -3.11`.
 3. Проверьте комплект и запустите три задачи с контрольными ответами.
 

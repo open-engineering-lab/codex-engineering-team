@@ -1,8 +1,8 @@
 # Установка в Windows x64
 
-Для установки достаточно `CET-Setup-0.4.0.exe`. В него входят Python и Tk для окна установщика. Доступ к сети и права администратора для записи в собственную папку не требуются.
+Для установки достаточно `CET-Setup-0.5.0.exe`. В него входят Python и Tk для окна установщика. Доступ к сети и права администратора для записи в собственную папку не требуются.
 
-Файл не подписан сертификатом Authenticode. Windows может показать предупреждение. Перед запуском сравните результат `Get-FileHash .\CET-Setup-0.4.0.exe -Algorithm SHA256` с контрольной суммой из доверенного источника.
+Файл не подписан сертификатом Authenticode. Windows может показать предупреждение. Перед запуском сравните результат `Get-FileHash .\CET-Setup-0.5.0.exe -Algorithm SHA256` с контрольной суммой из доверенного источника.
 
 1. Откройте EXE и выберите «Установка».
 2. Укажите пустую папку или введите путь к новой папке внутри существующей. Нажмите «Предпросмотр» и проверьте путь и список файлов.
@@ -20,7 +20,7 @@
 В PowerShell из папки с EXE выполните
 
 ```powershell
-$test = Start-Process -FilePath .\CET-Setup-0.4.0.exe -ArgumentList '--self-test' -WindowStyle Hidden -Wait -PassThru
+$test = Start-Process -FilePath .\CET-Setup-0.5.0.exe -ArgumentList '--self-test' -WindowStyle Hidden -Wait -PassThru
 $test.ExitCode
 ```
 
@@ -40,6 +40,6 @@ $python = Join-Path $venv 'Scripts\python.exe'
 
 Сборка включает файлы проекта по списку `install.inventory()`. PyInstaller добавляет среду выполнения и код установщика. После самопроверки скрипт записывает EXE рядом с папкой репозитория. Если файл с этим именем уже существует, сборка останавливается без перезаписи.
 
-SHA-256 опубликованного CET-Setup-0.4.0.exe
+SHA-256 опубликованного CET-Setup-0.5.0.exe
 
-`6cafdcfceadc49c0d53224a818803a8be0c30b3b5e39b072aaaab3ee9e79a244`
+`5bfbb6b9124b04333bbff427e017ac344eb0810241dd8ecdc7cc93aad6ee0fc2`

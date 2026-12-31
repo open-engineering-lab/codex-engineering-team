@@ -40,22 +40,23 @@ footer{border-top:1px solid #c7d6d8;border-bottom:0}
 html[lang=ru] [lang=en],html[lang=en] [lang=ru]{display:none}
 @media(max-width:940px){.hero,.grid{grid-template-columns:1fr;gap:24px}.hero{padding:32px 0}h1{font-size:clamp(39px,9vw,62px)}.grid p{margin:8px 0}header{padding:14px 0}nav{gap:8px}}
 @media(max-width:550px){button{font-size:14px;padding:9px}text{font-size:26px}#values{font-size:16px}.lab{padding:12px}.brand{font-size:15px}}
+#choices button{border:1px solid #66818a;padding:20px 6px;font:600 16px Consolas,monospace} #solution{border-left:5px solid #129586;padding-left:14px}
 </style>
 </head>
 <body>
 <header>
 <div class="brand"><svg width="41" height="41" viewBox="0 0 128 128" aria-hidden="true"><rect width="128" height="128" rx="26" fill="#092539"/><g fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M15 78H113M27 78V98M101 78V98" stroke="white" stroke-width="7"/><path d="M15 77L40 36L64 77L88 36L113 77M40 36H88" stroke="#53d9c6" stroke-width="6"/><path d="M47 97H81" stroke="#ffc460" stroke-width="6"/></g></svg>Open Engineering Lab</div>
-<nav><a href="https://github.com/open-engineering-lab/codex-engineering-team">GitHub ↗</a><div><button id="ru" aria-pressed="true">RU</button><button id="en" aria-pressed="false">EN</button></div></nav>
+<nav><a href="#excel">Excel ↓</a><a href="https://github.com/open-engineering-lab/codex-engineering-team">GitHub ↗</a><div><button id="ru" aria-pressed="true">RU</button><button id="en" aria-pressed="false">EN</button></div></nav>
 </header>
 <main>
 <div class="hero">
 <section>
-<small>CODEX / v0.4.0 &nbsp; · &nbsp; MIT</small>
+<small>CODEX / v0.5.0 &nbsp; · &nbsp; MIT</small>
 <h1>Codex<br>Engineering<br>Team</h1>
 <p lang="ru">15 профилей специалистов для Codex и учебные задачи с проверкой на Python. Меняйте положение силы на балке или ширину грузовой полосы и сверяйте результат по формулам.</p>
 <p lang="en">Explore 15 Russian-language specialist profiles for Codex and worked examples with Python checks. Move a load or adjust a tributary width and follow the equations.</p>
-<a class="cta" href="https://github.com/open-engineering-lab/codex-engineering-team/releases/tag/v0.4.0"><span lang="ru">Скачать EXE и ZIP</span><span lang="en">Get EXE and ZIP</span> ↓</a>
-<a href="https://github.com/open-engineering-lab/codex-engineering-team/blob/v0.4.0/docs/team-trial.md"><span lang="ru">Пробная задача</span><span lang="en">Team trial</span> ↗</a>
+<a class="cta" href="https://github.com/open-engineering-lab/codex-engineering-team/releases/tag/v0.5.0"><span lang="ru">Скачать EXE и ZIP</span><span lang="en">Get EXE and ZIP</span> ↓</a>
+<a href="https://github.com/open-engineering-lab/codex-engineering-team/blob/v0.5.0/docs/team-trial.md"><span lang="ru">Пробная задача</span><span lang="en">Team trial</span> ↗</a>
 </section>
 <section class="lab">
 <div class="row">
@@ -89,6 +90,22 @@ html[lang=ru] [lang=en],html[lang=en] [lang=ru]{display:none}
 <p id="formula"></p>
 </section>
 </div>
+<section id="excel" class="steps">
+<small>03 / EXCEL · <span lang="ru">ПРОВЕРКА СМЕТЫ</span><span lang="en">ESTIMATE REVIEW</span></small>
+<h2><span lang="ru">Какая ячейка не обновится?</span><span lang="en">Which cell will stay unchanged?</span></h2>
+<p lang="ru">Цена бетона в B1 выросла с 5 000 до 5 500 ₽/м³. В столбце A указан объём в м³. Выберите строку, где стоимость останется прежней после пересчёта.</p>
+<p lang="en">The concrete price in B1 rose from 5,000 to 5,500 RUB/m³. Column A holds volumes in m³. Pick the line whose cost will stay unchanged after recalculation.</p>
+<div class="grid" id="choices">
+<button data-cell="2" aria-pressed="false">A2 = 4 · B2 = A2*$B$1</button>
+<button data-cell="3" aria-pressed="false">A3 = 6 · B3 = 30000</button>
+<button data-cell="4" aria-pressed="false">A4 = 2 · B4 = A4*$B$1</button>
+</div>
+<div role="status" aria-live="polite">
+<div id="hint" hidden><p lang="ru">Эта формула ссылается на цену в B1. Найдите ячейку, где записано число.</p><p lang="en">That formula uses the price in B1. Look for a fixed number.</p></div>
+<div id="solution" hidden><p lang="ru">Верно. В B3 осталось 30 000 ₽. Формула <code>=A3*$B$1</code> даст 33 000 ₽. Итог сметы занижен на 3 000 ₽.</p><p lang="en">Correct. B3 still holds 30,000 RUB. With <code>=A3*$B$1</code> it becomes 33,000 RUB. The estimate is short by 3,000 RUB.</p></div>
+</div>
+<p><a href="https://github.com/open-engineering-lab/codex-engineering-team/blob/main/examples/excel_review.md"><span lang="ru">Проверить две книги на компьютере</span><span lang="en">Try two local workbook reviews</span> ↗</a> · <a href="https://github.com/open-engineering-lab/codex-engineering-team/issues/new?template=field_test.md"><span lang="ru">Оставить отзыв без файлов</span><span lang="en">Share feedback without files</span> ↗</a></p>
+</section>
 <section class="steps">
 <h2><span lang="ru">Как проверить расчёт</span><span lang="en">Check the calculation</span></h2>
 <div class="grid">
@@ -99,7 +116,7 @@ html[lang=ru] [lang=en],html[lang=en] [lang=ru]{display:none}
 <div><small>02 / <span lang="ru">СВЕРКА</span><span lang="en">REFERENCE</span></small>
 <p lang="ru">Нажмите «Сбросить». Для балки в задаче 2 реакции равны 15 и 9 кН. Для полосы в задаче 1 равнодействующая равна 120 кН.</p>
 <p lang="en">Select Reset. In example 2 the reactions are 15 and 9 kN. In example 1 the total strip load is 120 kN.</p>
-<a href="https://github.com/open-engineering-lab/codex-engineering-team/blob/v0.4.0/examples/README.md"><span lang="ru">Условия и решения</span><span lang="en">Worked examples</span> ↗</a></div>
+<a href="https://github.com/open-engineering-lab/codex-engineering-team/blob/v0.5.0/examples/README.md"><span lang="ru">Условия и решения</span><span lang="en">Worked examples</span> ↗</a></div>
 <div><small>03 / CODEX</small>
 <p lang="ru">Передайте двум специалистам одинаковые исходные данные по отдельности. Сравните уравнения равновесия и единицы измерения.</p>
 <p lang="en">Give two specialists the same inputs separately. Compare their equilibrium equations and units.</p>
@@ -108,7 +125,7 @@ html[lang=ru] [lang=en],html[lang=en] [lang=ru]{display:none}
 </section>
 </main>
 <footer><span lang="ru">Учебные примеры. Собственный вес и осадки опор не учтены. Проверка по нормам не выполняется.</span><span lang="en">Teaching examples only. No self-weight, support settlement or design code checks.</span>
-<a href="https://github.com/open-engineering-lab/codex-engineering-team/blob/v0.4.0/LICENSE">MIT</a></footer>
+<a href="https://github.com/open-engineering-lab/codex-engineering-team/blob/v0.5.0/LICENSE">MIT</a></footer>
 <script>
 const el=id=>document.getElementById(id), slider=el('slider');
 let english=false, beam=true;
@@ -168,6 +185,12 @@ el('strip').onclick=()=>select(false);
 el('ru').onclick=()=>language(false);
 el('en').onclick=()=>language(true);
 slider.oninput=draw;
+const choices=document.querySelectorAll('#choices button');
+for(const choice of choices)choice.onclick=()=>{
+ for(const item of choices)item.setAttribute('aria-pressed',String(item===choice));
+ el('solution').hidden=choice.dataset.cell!=='3';
+ el('hint').hidden=!el('solution').hidden;
+};
 el('reset').onclick=reset;
 language(!navigator.language.toLowerCase().startsWith('ru'));
 </script>

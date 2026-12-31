@@ -1,16 +1,19 @@
 ---
-name: First run / Первый запуск
-about: Report an independent trial using synthetic examples
+name: Excel trial / Проверка Excel
+about: Try the browser exercise or the local workbook demo using synthetic data
+title: "[Trial] v0.5.0 "
 ---
 
-No names, logs, private paths, credentials or client files. Используйте только вымышленные данные.
+Public report. Use the supplied examples only. No uploads, logs, paths, names or client data.
+Публичный отзыв. Используйте только учебные примеры. Не добавляйте файлы, журналы, пути или личные данные.
 
-**Release, OS, Python / Версия, ОС, Python**
+- [ ] Browser / Задание на сайте
+- [ ] Python demo / Ведомость и смета
 
-**Steps / Что проверили**
+**Version and browser or Python / Версия проекта и браузера или Python**
 
-**Expected and observed result with units / Что ожидали и получили**
+**Which cell did you find? / Какую ячейку нашли?**
 
-**First confusing step / Что вызвало затруднение**
+**Expected and observed result / Ожидаемый и фактический результат**
 
-**Suggested improvement / Что улучшить**
+**Where did you get stuck? / Какой шаг вызвал затруднение?**

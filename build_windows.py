@@ -8,7 +8,7 @@ from tempfile import TemporaryDirectory
 
 import install
 
-NAME = "CET-Setup-0.4.0"
+NAME = "CET-Setup-0.5.0"
 
 
 def build():

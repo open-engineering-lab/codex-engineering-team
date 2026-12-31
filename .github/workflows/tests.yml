@@ -21,7 +21,7 @@ jobs:
       - run: python examples/demo.py
       - run: python doctor.py
       - run: python examples/structures.py
-      - run: python -m unittest test_install test_benchmark test_setup test_format
+      - run: python -m unittest test_install test_benchmark test_setup test_format test_excel_review
       - run: python -m unittest discover
         working-directory: adaptive-engineering-router
       - run: python -m unittest discover

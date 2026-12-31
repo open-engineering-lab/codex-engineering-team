@@ -1,8 +1,12 @@
-# Codex Engineering Team v0.4.0
+# Codex Engineering Team v0.5.0
 
 [Russian README](../README.md) · [Examples](../examples/README.md) · [Project rules](../AGENTS.md) · [MIT license](../LICENSE)
 
 This community project provides Russian-language instructions and Python tools for civil and bridge engineering. You can inspect a project register or run the offline checks without a Codex account. To delegate work, you need a Codex client that supports project agents. Most prompts, reference notes and some diagnostic messages are in Russian.
+
+## Review an Excel revision
+
+[Try the browser challenge](https://open-engineering-lab.github.io/codex-engineering-team/#excel) or [generate and review two workbook revisions locally](../examples/excel_review.md#english). No Excel installation or Codex account required. The CLI uses openpyxl for static checks without recalculating formulas.
 
 ## First run
 
@@ -123,7 +127,7 @@ The first run may need network access to download the vocabulary for `o200k_base
 External applications, MCP servers and credentials are separate prerequisites for the features that use them. Keep project files, logs, access keys and client names private. For a bug report, include the release version, exact command, sanitized input and expected and actual behavior. A qualified engineer must review all results before use in design or construction.
 
 
-## Explore version 0.4.0
+## Explore version 0.5.0
 
 Open [beam.html](../examples/beam.html) locally in your browser after extracting the ZIP. Move the load to midspan. Both reactions should read 12 kN and the peak bending moment should be 48 kN·m. Reset to compare with example 2. Run `python examples/structures.py` for cantilever deflection and a two-bar suspension. These examples use idealized linear elastic models.
 
@@ -136,6 +140,6 @@ Install `tiktoken==0.12.0` and run `python select_format.py A.csv B.csv` for com
 
 ## Windows installer and interactive examples
 
-Visit the [bilingual demo](https://open-engineering-lab.github.io/codex-engineering-team/) or open docs/index.html locally. Download CET-Setup-0.4.0.exe from the [release](https://github.com/open-engineering-lab/codex-engineering-team/releases/tag/v0.4.0). It is unsigned. Verify the SHA-256 digest before running it. Select a new empty folder and preview the installation. Keep the installer for removal. The wizard includes its own runtime. Installed Python scripts still require Python 3.11 or later.
+Visit the [bilingual demo](https://open-engineering-lab.github.io/codex-engineering-team/) or open docs/index.html locally. Download CET-Setup-0.5.0.exe from the [release](https://github.com/open-engineering-lab/codex-engineering-team/releases/tag/v0.5.0). It is unsigned. Verify the SHA-256 digest before running it. Select a new empty folder and preview the installation. Keep the installer for removal. The wizard includes its own runtime. Installed Python scripts still require Python 3.11 or later.
 
 [Review trial](team-trial.md) · [Build instructions](windows.md)
