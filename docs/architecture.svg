@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-label="Codex project architecture">
+<rect width="960" height="420" rx="20" fill="#092539"/>
+<g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+<text x="480" y="46" fill="#53d9c6" font-size="17" letter-spacing="3">CODEX ENGINEERING TEAM   /   0.2</text>
+<g fill="none" stroke="#75b5bf" stroke-width="2"><path d="M480 125V152H170V179M480 152H790V179M480 152V179"/></g>
+<rect x="308" y="66" width="344" height="60" fill="#53d9c6" rx="12"/>
+<text x="480" y="104" font-size="22" font-weight="bold" fill="#092539">AGENTS.md</text>
+<rect x="30" y="179" width="280" height="72" rx="10" fill="#163e54"/><text x="170" y="208" font-size="20" fill="white">15 role profiles</text><text x="170" y="234" font-size="16" fill="#bcdde5">.codex/agents</text><rect x="340" y="179" width="280" height="72" rx="10" fill="#163e54"/><text x="480" y="208" font-size="20" fill="white">10 domain skills</text><text x="480" y="234" font-size="16" fill="#bcdde5">.agents/skills</text><rect x="650" y="179" width="280" height="72" rx="10" fill="#163e54"/><text x="790" y="208" font-size="20" fill="white">Team references</text><text x="790" y="234" font-size="16" fill="#bcdde5">plugins/engineering-team</text>
+<text x="480" y="304" font-size="16" letter-spacing="3" fill="#f6ba50">OPTIONAL PYTHON TOOLS</text>
+<rect x="30" y="328" width="210" height="60" rx="9" fill="none" stroke="#f6ba50"/><text x="135" y="365" font-size="20" fill="#fff">Router</text><rect x="260" y="328" width="210" height="60" rx="9" fill="none" stroke="#f6ba50"/><text x="365" y="365" font-size="20" fill="#fff">Optimizer</text><rect x="490" y="328" width="210" height="60" rx="9" fill="none" stroke="#f6ba50"/><text x="595" y="365" font-size="20" fill="#fff">Workspace</text><rect x="720" y="328" width="210" height="60" rx="9" fill="none" stroke="#f6ba50"/><text x="825" y="365" font-size="20" fill="#fff">Research Toolkit</text></g></svg>
