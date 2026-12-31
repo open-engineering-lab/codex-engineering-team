@@ -17,6 +17,8 @@ To try the same case in Codex, ask `structural_engineer` to solve it and compare
 
 [English setup guide](docs/English.md) · [Test runs](https://github.com/open-engineering-lab/codex-engineering-team/actions/workflows/tests.yml) · [Release history](https://github.com/open-engineering-lab/codex-engineering-team/releases) · [Contribute / Как помочь](CONTRIBUTING.md)
 
+**В ветке main после выпуска 0.2.0** · [Сравнение трёх форматов](docs/benchmark.md). Когда изменилась масса всех 1000 позиций, выборка только по массе заняла 10 027 входных токенов против 20 037 для двух CSV. Для воспроизведения используйте текущую ветку main.
+
 **Версия 0.2.0** объединяет 15 профилей специалистов, 10 инженерных методик и четыре набора инструментов Python. Можно начать с расчёта балки, проверить формулу в таблице или сравнить две редакции ведомости. Для учебных примеров достаточно Python 3.11.
 
 ## Быстрый старт
