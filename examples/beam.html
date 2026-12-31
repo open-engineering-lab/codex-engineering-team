@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Beam lab | Open Engineering Lab</title>
+<style>body{background:#092539;color:#f5fbff;font:18px/1.55 system-ui;margin:auto;max-width:800px;padding:5vw}small,b{color:#64e2ca}h1{font-size:clamp(32px,6vw,54px);line-height:1.1;margin:16px 0}section{background:#12374d;border:1px solid #33596d;border-radius:18px;padding:20px}svg,input{width:100%;accent-color:#64e2ca}text{font:22px system-ui;fill:white}output{color:#ffc460;font-weight:bold}button{background:#64e2ca;border:0;padding:12px 20px;color:#092539;font-weight:bold;border-radius:8px;cursor:pointer}p{color:#c9dfeb}</style>
+<small>OPEN ENGINEERING LAB / 01</small><h1>Where does the load go?</h1>
+<p>Move a 24 kN point load along an 8 m simply supported beam. Watch the support reactions and bending moment change.</p>
+<section><svg viewBox="0 0 720 310" role="img" aria-label="Beam and bending moment diagram">
+<path d="M60 110H660" stroke="white" stroke-width="9"/><path d="M60 115l-18 29h36zM660 115l-18 29h36zM640 150h40" fill="#64e2ca" stroke="#64e2ca" stroke-width="3"/>
+<g id="force"><path d="M0 45v54m-12-14L0 99l12-14" fill="none" stroke="#ffc460" stroke-width="6"/><text y="30" text-anchor="middle">24 kN</text></g>
+<text x="17" y="137">A</text><text x="686" y="137">B</text><text x="360" y="145" text-anchor="middle">8 m</text>
+<path id="curve" stroke="#64e2ca" stroke-width="3" fill="#1d605f"/><text x="360" y="302" text-anchor="middle">Bending moment · kN·m</text></svg>
+<label for="load">Distance from A · <b id="distance"></b></label><input id="load" type="range" min="0.5" max="7.5" step="0.5" value="3">
+<output id="result"></output></section>
+<h2>Check the calculation</h2><p id="check"></p><button id="reset">Reset to example 2</button>
+<p>Run <code>python examples/demo.py</code> to verify the 3 m case. Give the span, load and distance to two Codex roles separately. Ask each to check equilibrium before comparing answers.</p><small>Teaching example only. No self-weight, settlement or design checks.</small>
+<script>
+const el=id=>document.getElementById(id);
+function draw(){
+ const a=Number(el('load').value),x=60+75*a,B=24*a/8,A=24-B,M=A*a;
+ el('force').setAttribute('transform','translate('+x+' 0)');
+ el('curve').setAttribute('d','M60 175 L'+x+' '+(175+2*M)+' L660 175 Z');
+ el('distance').textContent=a+' m';
+ el('result').textContent='A = '+A+' kN · B = '+B+' kN · Peak moment = '+M+' kN·m';
+ el('check').textContent='Taking moments about A gives B = 24 × '+a+' / 8 = '+B+' kN. Vertical equilibrium gives A = 24 − '+B+' = '+A+' kN. Both sides give the same moment: '+A+' × '+a+' = '+B+' × '+(8-a)+' = '+M+' kN·m.';
+}
+el('load').oninput=draw;el('reset').onclick=()=>{el('load').value=3;draw()};draw();
+</script></html>

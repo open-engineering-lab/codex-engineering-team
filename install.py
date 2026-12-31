@@ -12,7 +12,8 @@ RECEIPT = ".codex-engineering-team.json"
 
 def inventory():
     """Keep runtime state, credentials and untracked scripts out of the copy."""
-    yield from ("AGENTS.md", "LICENSE", "check.py", "requirements-optional.txt",
+    yield from ("install.py", "doctor.py", "setup_gui.py", "benchmark.py", "select_format.py",
+                "examples/beam.html", "examples/structures.py", "examples/structures.md", "AGENTS.md", "LICENSE", "check.py", "requirements-optional.txt",
                 ".agents/plugins/marketplace.json", "plugins/engineering-team/plugin.json")
     for name in ("examples/README.md", "examples/demo.py"):
         if (ROOT / name).exists():

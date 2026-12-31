@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-label="Codex project architecture">
 <rect width="960" height="420" rx="20" fill="#092539"/>
 <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
-<text x="480" y="46" fill="#53d9c6" font-size="17" letter-spacing="3">CODEX ENGINEERING TEAM   /   0.2</text>
+<text x="480" y="46" fill="#53d9c6" font-size="17" letter-spacing="3">CODEX ENGINEERING TEAM   /   0.3</text>
 <g fill="none" stroke="#75b5bf" stroke-width="2"><path d="M480 125V152H170V179M480 152H790V179M480 152V179"/></g>
 <rect x="308" y="66" width="344" height="60" fill="#53d9c6" rx="12"/>
 <text x="480" y="104" font-size="22" font-weight="bold" fill="#092539">AGENTS.md</text>

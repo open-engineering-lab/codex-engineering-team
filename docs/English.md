@@ -1,4 +1,4 @@
-# Codex Engineering Team v0.2.0
+# Codex Engineering Team v0.3.0
 
 [Russian README](../README.md) · [Examples](../examples/README.md) · [Project rules](../AGENTS.md) · [MIT license](../LICENSE)
 
@@ -121,3 +121,14 @@ The first run may need network access to download the vocabulary for `o200k_base
 | Routing cannot confirm a launch | Inspect the native thread and the [recovery guide](../adaptive-engineering-router/RECOVERY.md) before retrying. |
 
 External applications, MCP servers and credentials are separate prerequisites for the features that use them. Keep project files, logs, access keys and client names private. For a bug report, include the release version, exact command, sanitized input and expected and actual behavior. A qualified engineer must review all results before use in design or construction.
+
+
+## Explore version 0.3.0
+
+Open [beam.html](../examples/beam.html) locally in your browser after extracting the ZIP. Move the load to midspan. Both reactions should read 12 kN and the peak bending moment should be 48 kN·m. Reset to compare with example 2. Run `python examples/structures.py` for cantilever deflection and a two-bar suspension. These examples use idealized linear elastic models.
+
+Use `python setup_gui.py` with Tkinter, switch to English, select a fresh folder, preview and install. Keep the original release for removal. Use `python doctor.py` to inspect the source or `python doctor.py ../engineering-demo` to check an installation. Optional packages are reported separately. Do not overwrite older installations.
+
+Install `tiktoken==0.12.0` and run `python select_format.py A.csv B.csv` for comma-delimited UTF-8 files with unique id values and a mass_kg column. The first run may fetch the tokenizer vocabulary. Counts go to stderr and the shortest eligible prompt goes to stdout. Use `--mass-only` only when other column changes do not matter. Review the output before sharing.
+
+[Read the pilot comparison](comparison.md) or [report your first run](https://github.com/open-engineering-lab/codex-engineering-team/issues/new?template=field_test.md).

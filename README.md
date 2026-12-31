@@ -17,13 +17,20 @@ To try the same case in Codex, ask `structural_engineer` to solve it and compare
 
 [English setup guide](docs/English.md) · [Test runs](https://github.com/open-engineering-lab/codex-engineering-team/actions/workflows/tests.yml) · [Release history](https://github.com/open-engineering-lab/codex-engineering-team/releases) · [Contribute / Как помочь](CONTRIBUTING.md)
 
-**В ветке main после выпуска 0.2.0** · [Сравнение трёх форматов](docs/benchmark.md). Когда изменилась масса всех 1000 позиций, выборка только по массе заняла 10 027 входных токенов против 20 037 для двух CSV. Для воспроизведения используйте текущую ветку main.
+## Новое в 0.3.0
 
-**Версия 0.2.0** объединяет 15 профилей специалистов, 10 инженерных методик и четыре набора инструментов Python. Можно начать с расчёта балки, проверить формулу в таблице или сравнить две редакции ведомости. Для учебных примеров достаточно Python 3.11.
+- Запустите `python setup_gui.py` из распакованного архива. Для графической установки нужен Tkinter. В Windows также можно открыть файл через Python. Выберите новую папку, просмотрите список файлов и подтвердите установку. Для обновления используйте отдельную папку. Для удаления предыдущей версии сохраните её исходный архив.
+- `python doctor.py` проверяет исходный комплект, а `python doctor.py ../engineering-demo` сверяет установленную копию и её контрольные суммы. Отчёт на английском.
+- [Выбор формата](docs/format.md) сравнивает число токенов нескольких представлений таблиц. Требуется `python -m pip install tiktoken==0.12.0`.
+- [Сравнение ответов](docs/comparison.md) показывает результаты трёх сеансов Codex на одинаковых задачах.
+- [Консоль и подвеска](examples/structures.md) проверяются командой `python examples/structures.py`. Для интерактивной демонстрации откройте [beam.html](examples/beam.html) из распакованной папки в браузере.
+- [Оставьте отзыв о первом запуске](https://github.com/open-engineering-lab/codex-engineering-team/issues/new?template=field_test.md). Используйте только учебные данные.
+
+**Версия 0.3.0** объединяет 15 профилей специалистов, 10 инженерных методик и четыре набора инструментов Python. Можно начать с расчёта балки, проверить формулу в таблице или сравнить две редакции ведомости. Для учебных примеров достаточно Python 3.11.
 
 ## Быстрый старт
 
-1. [Скачайте ZIP](https://github.com/open-engineering-lab/codex-engineering-team/archive/refs/tags/v0.2.0.zip) и распакуйте вместе со скрытыми каталогами.
+1. [Скачайте ZIP](https://github.com/open-engineering-lab/codex-engineering-team/archive/refs/tags/v0.3.0.zip) и распакуйте вместе со скрытыми каталогами.
 2. Откройте терминал в папке с `check.py`. В Windows вместо `python` можно использовать `py -3.11`.
 3. Проверьте комплект и запустите три задачи с контрольными ответами.
 
